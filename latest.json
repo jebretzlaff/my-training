@@ -70,7 +70,7 @@
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-18T07:23:56.772444",
+    "last_updated": "2026-12-18T14:07:00.929200",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.92"
@@ -161,7 +161,7 @@
       "w_prime": 21724,
       "w_prime_kj": 21.7,
       "p_max": 1195,
-      "vo2max": null,
+      "vo2max": 56.0,
       "sports": {
         "cycling": {
           "lthr": 186,
@@ -448,8 +448,8 @@
     "w_prime_kj": 21.7,
     "p_max": 1195,
     "power_model_source": "wellness.sportInfo",
-    "vo2max": null,
-    "calculation_timestamp": "2026-12-18T07:23:56.771586",
+    "vo2max": 56.0,
+    "calculation_timestamp": "2026-12-18T14:07:00.927893",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 6,
@@ -724,7 +724,7 @@
       "respiration": null,
       "body_fat_pct": null,
       "abdomen_cm": null,
-      "steps": 3323,
+      "steps": 3896,
       "hydration_volume_l": null,
       "kcal_consumed": null,
       "carbohydrates_g": null,
@@ -746,7 +746,7 @@
       "sleep_score": null,
       "mental_energy": null,
       "avg_sleeping_hr": null,
-      "vo2max": null,
+      "vo2max": 56.0,
       "fatigue": null,
       "soreness": null,
       "stress": null,
