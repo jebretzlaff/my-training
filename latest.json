@@ -64,13 +64,13 @@
     "quick_stats": {
       "total_training_hours": 0.0,
       "total_training_formatted": "0s",
-      "total_activities": 2,
+      "total_activities": 3,
       "total_tss": 0
     }
   },
   "metadata": {
     "athlete_id": "REDACTED",
-    "last_updated": "2026-12-20T13:14:21.487490",
+    "last_updated": "2026-12-20T17:45:17.132605",
     "data_range_days": 7,
     "extended_range_days": 28,
     "version": "3.92"
@@ -107,7 +107,7 @@
       },
       "tsb": {
         "status": "green",
-        "value": 9.8
+        "value": -0.7
       }
     },
     "signal_summary": {
@@ -148,11 +148,11 @@
     "period_description": "Last 7 days of training (including today)",
     "note": "Duration calculated from API moving_time field.",
     "total_duration_decimal_hours": 0.0,
-    "total_activities": 2,
+    "total_activities": 3,
     "by_activity_type": {
       "Unknown": {
         "duration_decimal_hours": 0.0,
-        "count": 2,
+        "count": 3,
         "tss": 0,
         "distance_km": 0.0
       }
@@ -160,16 +160,16 @@
   },
   "current_status": {
     "fitness": {
-      "ctl": 17.62,
-      "atl": 7.78,
-      "tsb": 9.84,
-      "ramp_rate": -1.07,
+      "ctl": 19.88,
+      "atl": 20.56,
+      "tsb": -0.68,
+      "ramp_rate": 1.19,
       "fitness_source": "From Intervals.icu API (reflects completed workouts)"
     },
     "thresholds": {
-      "eftp": 260.0,
-      "w_prime": 21680,
-      "w_prime_kj": 21.7,
+      "eftp": 262.0,
+      "w_prime": 21054,
+      "w_prime_kj": 21.1,
       "p_max": 1473,
       "vo2max": null,
       "sports": {
@@ -352,32 +352,32 @@
         },
         "anchors": {
           "5s": {
-            "current_watts": 584,
+            "current_watts": 844,
             "previous_watts": 753,
-            "pct_change": -22.4
+            "pct_change": 12.1
           },
           "60s": {
-            "current_watts": 304,
+            "current_watts": 372,
             "previous_watts": 325,
-            "pct_change": -6.5
+            "pct_change": 14.5
           },
           "300s": {
-            "current_watts": 198,
+            "current_watts": 311,
             "previous_watts": 246,
-            "pct_change": -19.5
+            "pct_change": 26.4
           },
           "1200s": {
-            "current_watts": 159,
+            "current_watts": 274,
             "previous_watts": 223,
-            "pct_change": -28.7
+            "pct_change": 22.9
           },
           "3600s": {
-            "current_watts": null,
+            "current_watts": 241,
             "previous_watts": 204,
-            "pct_change": null
+            "pct_change": 18.1
           }
         },
-        "rotation_index": null,
+        "rotation_index": -7.2,
         "note": "Compares MMP at 5 anchor durations (5s neuromuscular, 60s anaerobic, 300s MAP, 1200s threshold, 3600s endurance) across two 28d windows. rotation_index = mean(5s,60s pct_change) - mean(1200s,3600s pct_change). Positive = sprint-biased gains, negative = endurance-biased. 300s excluded from rotation (transitional). Null when either window has fewer than 3 valid anchor durations."
       },
       "hr_curve_delta": {
@@ -392,27 +392,27 @@
         },
         "anchors": {
           "60s": {
-            "current_bpm": 189,
+            "current_bpm": 202,
             "previous_bpm": 199,
-            "pct_change": -5.0
+            "pct_change": 1.5
           },
           "300s": {
-            "current_bpm": 173,
+            "current_bpm": 199,
             "previous_bpm": 196,
-            "pct_change": -11.7
+            "pct_change": 1.5
           },
           "1200s": {
-            "current_bpm": 162,
+            "current_bpm": 193,
             "previous_bpm": 192,
-            "pct_change": -15.6
+            "pct_change": 0.5
           },
           "3600s": {
-            "current_bpm": 146,
+            "current_bpm": 184,
             "previous_bpm": 190,
-            "pct_change": -23.2
+            "pct_change": -3.2
           }
         },
-        "rotation_index": 11.0,
+        "rotation_index": 2.9,
         "note": "Compares max sustained HR at 4 anchor durations (60s anaerobic ceiling, 300s VO2max HR, 1200s threshold HR, 3600s endurance HR) across two 28d windows. rotation_index = mean(60s,300s pct_change) - mean(1200s,3600s pct_change). Positive = intensity-biased HR shift, negative = endurance-biased. No sport filter \u2014 HR is cross-sport physiological (dominated by hardest efforts). IMPORTANT: rising max sustained HR is ambiguous \u2014 may indicate improved cardiac output (good) or accumulated fatigue/dehydration/heat (bad). Cross-reference with resting HRV, resting HR, RPE, and environmental context before interpreting. Null when either window has fewer than 3 valid anchor durations."
       },
       "sustainability_profile": {
@@ -439,7 +439,7 @@
       ],
       "basis": {
         "stream_1": {
-          "ctl_slope": -8.42,
+          "ctl_slope": -7.85,
           "acwr_trend": "rising",
           "hard_day_pattern": 0.8,
           "weeks_available": 5
@@ -479,18 +479,18 @@
       "benchmark_percentage": null,
       "seasonal_expected": null
     },
-    "eftp": 260.0,
-    "w_prime": 21680,
-    "w_prime_kj": 21.7,
+    "eftp": 262.0,
+    "w_prime": 21054,
+    "w_prime_kj": 21.1,
     "p_max": 1473,
     "power_model_source": "wellness.sportInfo",
     "vo2max": null,
-    "calculation_timestamp": "2026-12-20T13:14:21.486470",
+    "calculation_timestamp": "2026-12-20T17:45:17.131765",
     "data_quality": {
       "hrv_data_points": 0,
       "rhr_data_points": 7,
-      "activities_7d": 2,
-      "activities_28d": 5,
+      "activities_7d": 3,
+      "activities_28d": 6,
       "planned_workouts_7d": 0,
       "ftp_history_days": {
         "indoor": 0,
@@ -499,6 +499,41 @@
     }
   },
   "recent_activities": [
+    {
+      "id": "21410631686",
+      "date": "2026-12-20T08:00:24",
+      "type": "Unknown",
+      "name": "",
+      "duration_hours": 0.0,
+      "distance_km": 0.0,
+      "tss": null,
+      "intensity_factor": null,
+      "avg_power": null,
+      "normalized_power": null,
+      "avg_hr": null,
+      "max_hr": null,
+      "avg_cadence": null,
+      "avg_speed": null,
+      "max_speed": null,
+      "avg_pace": null,
+      "avg_temp": null,
+      "weather": null,
+      "humidity": null,
+      "wind_speed": null,
+      "work_kj": null,
+      "calories": null,
+      "carbs_used": null,
+      "carbs_ingested": null,
+      "variability_index": null,
+      "decoupling": null,
+      "efficiency_factor": null,
+      "hrrc": null,
+      "elevation_m": null,
+      "feel": null,
+      "rpe": null,
+      "zone_distribution": null,
+      "has_intervals": false
+    },
     {
       "id": "21409628967",
       "date": "2026-12-20T07:29:05",
@@ -858,7 +893,7 @@
     "total_training_hours": 0.0,
     "total_training_formatted": "0s",
     "total_tss": 0,
-    "activities_count": 2,
+    "activities_count": 3,
     "avg_hrv": null,
     "avg_resting_hr": 57.6
   },
